@@ -9,7 +9,8 @@ The CV's structure is simple and regular:
     \\section{TITLE}            a top-level section
     \\h{Subtitle}               a group heading inside a section
     \\suprow{date}{content}     a two-column entry, and likewise \\cvrow and
-    \\pubrow                    \\pubrow; they differ only in column widths
+    \\pubrow                    \\pubrow; they differ only in column widths;
+                               an empty date continues the entry above it
 
 Inside an entry's content, \\newline separates lines, \\textbf marks the entry
 title and \\light the muted detail lines. Each line is emitted as a small,
@@ -184,6 +185,9 @@ def inline(tex):
     s = repl_cmd(s, "textbf", (1, lambda t: f"<strong>{t}</strong>"))
     s = repl_cmd(s, "textit", (1, lambda t: f"<em>{t}</em>"))
     s = repl_cmd(s, "emph", (1, lambda t: f"<em>{t}</em>"))
+    # \sout (ulem) is a struck-through word kept on purpose, e.g. "How to
+    # \sout{survive} thrive": <s> carries it, cv.html renders lines as HTML
+    s = repl_cmd(s, "sout", (1, lambda t: f"<s>{t}</s>"))
     s = repl_cmd(s, "textsuperscript", (1, lambda t: f"<sup>{t}</sup>"))
     s = repl_cmd(s, "light", (1, lambda t: f'<span class="cv-muted">{t}</span>'))
     s = repl_cmd(s, "tagg", (1, lambda t: f'<span class="cv-tag">{t}</span>'))
@@ -244,6 +248,13 @@ def parse_blocks(body):
             break
         args, end = read_args(body, m.end(), 2)
         date_raw, content = args
+        # An empty date, \suprow{}{...}, continues the entry above it: the .tex
+        # splits a long list across rows so the PDF can break the page there.
+        # Online it is one list, so its lines join the previous entry.
+        if not date_raw.strip() and entries:
+            entries[-1]["lines"].extend(split_lines(content))
+            i = end
+            continue
         entry = {"date": "", "duration": "", "lines": split_lines(content)}
         # \datemonths{2010}{5 months} is a year with a duration under it. Kept
         # as two fields so the page can centre the year and set the duration on

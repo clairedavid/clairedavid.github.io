@@ -39,10 +39,11 @@
           "heading": "",
           "entries": [
             {
-              "date": "2023 – 2025",
+              "date": "2023 – 2026",
               "duration": "",
               "lines": [
-                "<strong>Academic Director, <em>AI for Science</em>*, AIMS South Africa</strong>",
+                "<strong>Academic Director, <em>AI for Science</em>*, AIMS South Africa</strong> <span class=\"cv-muted\">(2023 – 2025)</span>",
+                "<strong>Student Advancement Director</strong> <span class=\"cv-muted\">(2025 – 2026)</span>",
                 "<strong>Resident Researcher in Machine Learning, AIMS South Africa</strong>",
                 "<span class=\"cv-muted\">* MSc program funded by Google DeepMind: <a href=\"https://ai.aims.ac.za\" target=\"_blank\" rel=\"noopener\">ai.aims.ac.za</a></span>"
               ]
@@ -162,7 +163,7 @@
               "duration": "",
               "lines": [
                 "<strong>Co-convener of Training &amp; Documentation, DUNE Computing Consortium</strong>",
-                "<span class=\"cv-muted\">Deep Underground Neutrino Experiment, Fermilab; <a href=\"https://doi.org/10.48550/arXiv.2310.07342\" target=\"_blank\" rel=\"noopener\">arXiv:2310.07342</a></span>"
+                "<span class=\"cv-muted\">Deep Underground Neutrino Experiment, Fermilab; <a href=\"https://doi.org/10.3389/fdata.2025.1497622\" target=\"_blank\" rel=\"noopener\">Front. Big Data <strong>8</strong> (2025) 1497622</a></span>"
               ]
             },
             {
@@ -208,7 +209,7 @@
               "lines": [
                 "<strong>Automatic mapping of confidence sets to confidence intervals for intractable statistical models</strong>",
                 "<span class=\"cv-muted\">With Prof. Harrison B. Prosper (Florida State U.) &amp; Prof. Olivia Prosper-Feldman (U. of Tennessee)</span>",
-                "<span class=\"cv-muted\">Expected completion: December 2026</span>"
+                "<span class=\"cv-muted\">Expected completion: May 2027</span>"
               ]
             }
           ]
@@ -222,7 +223,8 @@
               "lines": [
                 "<strong>Physics-Informed Neural Network as solver of the photon orbit equation around a black hole</strong>",
                 "<span class=\"cv-muted\">With Tlotlo Oepeng (formerly AIMS South Africa) &amp; Prof. H. B. Prosper (FSU)</span>",
-                "<span class=\"cv-muted\">Paper submitted to the Machine Learning for Physical Science (ML4PS) 2026 workshop</span>"
+                "<span class=\"cv-muted\">Paper accepted to the <a href=\"https://ml4physicalsciences.github.io/2026/\" target=\"_blank\" rel=\"noopener\">Machine Learning and the Physical Sciences (ML4PS) 2026</a> workshop</span>",
+                "<span class=\"cv-muted\"><a href=\"https://arxiv.org/abs/2611.33953\" target=\"_blank\" rel=\"noopener\">arXiv:2611.33953</a></span>"
               ]
             },
             {
@@ -244,7 +246,7 @@
               "lines": [
                 "<strong>DUNE Computing Consortium</strong>",
                 "<span class=\"cv-muted\">Led first R&amp;D on an interactive analysis facility for DUNE using columnar computing</span>",
-                "<span class=\"cv-muted\">Re-designed and co-organized three DUNE Computing tutorials → <a href=\"https://doi.org/10.3389/fdata.2025.1497622\" target=\"_blank\" rel=\"noopener\">Front. Big Data <strong>8</strong> (2025) 1497622</a></span>",
+                "<span class=\"cv-muted\">Re-designed and co-organized three DUNE tutorials, reported in <a href=\"https://doi.org/10.3389/fdata.2025.1497622\" target=\"_blank\" rel=\"noopener\">Front. Big Data <strong>8</strong> (2025) 1497622</a></span>",
                 "<span class=\"cv-muted\">Modernized DUNE Computing wiki; designed &amp; deployed DUNE's automated <a href=\"https://abc.dunescience.org/\" target=\"_blank\" rel=\"noopener\">glossary</a></span>"
               ]
             },
@@ -511,6 +513,15 @@
           "heading": "Invited Lectures",
           "entries": [
             {
+              "date": "Oct. 2026",
+              "duration": "",
+              "lines": [
+                "<strong>Introduction to Artificial Intelligence &amp; Data Science, AIMS Cameroon</strong>",
+                "<span class=\"cv-muted\">Graduate course; 15 lectures (28 hours) + tutorials (5 hours) + coaching (2 hours); 99 students</span>",
+                "<span class=\"cv-muted\">Skill course, required for all MSc streams</span>"
+              ]
+            },
+            {
               "date": "Oct. 2025",
               "duration": "",
               "lines": [
@@ -670,7 +681,7 @@
               "duration": "",
               "lines": [
                 "<strong>Autumn School for High Energy Physics, Maria Laach, Germany</strong>",
-                "<span class=\"cv-muted\">Invited group coordinator; tutoring graduate students projects in experimental particle physics; 15 participants</span>"
+                "<span class=\"cv-muted\">Invited group coordinator; tutoring graduate students projects in particle physics; 15 participants</span>"
               ]
             },
             {
@@ -797,6 +808,14 @@
           "heading": "Service to AIMS",
           "entries": [
             {
+              "date": "2023 – 2026",
+              "duration": "",
+              "lines": [
+                "<strong>Led interactive sessions on “Time &amp; Project Management”, AIMS network</strong>",
+                "<span class=\"cv-muted\">For MSc students at AIMS South Africa, Senegal, Ghana and Cameroon; 1 hour; delivered 9 times</span>"
+              ]
+            },
+            {
               "date": "2024 – 2026",
               "duration": "",
               "lines": [
@@ -806,13 +825,14 @@
               ]
             },
             {
-              "date": "2023 – 2025",
+              "date": "2023 – 2026",
               "duration": "",
               "lines": [
                 "<strong>Founded student clubs to foster initiative and campus life, AIMS South Africa</strong>",
                 "<span class=\"cv-muted\">Student-run, with dedicated budget; adapted each year to cohort interests</span>",
                 "<span class=\"cv-muted\">2023–24: Arts, Fitness, Hike &amp; Walk, Paper Reading, Running</span>",
-                "<span class=\"cv-muted\">2024–25: Board Game, Cultural, Dance, Media, Running, Soccer</span>"
+                "<span class=\"cv-muted\">2024–25: Board Game, Cultural, Dance, Media, Running, Soccer</span>",
+                "<span class=\"cv-muted\">2025–26: Board Game, Cultural, Dance, Hiking, Media, Running, Soccer</span>"
               ]
             },
             {
@@ -853,6 +873,14 @@
         {
           "heading": "Service to the Field",
           "entries": [
+            {
+              "date": "2026",
+              "duration": "",
+              "lines": [
+                "<strong>Co-ombud, Kruger 2026: Discovery Physics at the LHC</strong>",
+                "<span class=\"cv-muted\">Nominated as one of the two ombuds to confidentially support workshop participants in case of a violation of the code of conduct</span>"
+              ]
+            },
             {
               "date": "2024",
               "duration": "",
@@ -919,7 +947,7 @@
               ]
             },
             {
-              "date": "2023 –  2026",
+              "date": "2023 – 2026",
               "duration": "",
               "lines": [
                 "South African Institute of Physics (SAIP)"
@@ -948,7 +976,7 @@
               "date": "2026",
               "duration": "",
               "lines": [
-                "<strong>Reviewer, Nederlandse Organisatie voor Wetenschappelijk Onderzoek (NOW)</strong>",
+                "<strong>Reviewer, Nederlandse Organisatie voor Wetenschappelijk Onderzoek (NWO)</strong>",
                 "<span class=\"cv-muted\">Dutch Research Council</span>"
               ]
             },
@@ -956,7 +984,7 @@
               "date": "2025",
               "duration": "",
               "lines": [
-                "<strong>Nominated reviewer, Machine Learning for Physical Sciences Workshop (ML4PS), NeurIPS 2025</strong>",
+                "<strong>Nominated reviewer, Machine Learning and the Physical Sciences Workshop (ML4PS), NeurIPS 2025</strong>",
                 "<span class=\"cv-muted\">Reviewed 2 papers</span>"
               ]
             },
@@ -964,7 +992,7 @@
               "date": "2024",
               "duration": "",
               "lines": [
-                "<strong>Nominated reviewer, Machine Learning for Physical Sciences Workshop (ML4PS), NeurIPS 2024</strong>",
+                "<strong>Nominated reviewer, Machine Learning and the Physical Sciences Workshop (ML4PS), NeurIPS 2024</strong>",
                 "<span class=\"cv-muted\">Reviewed 2 papers</span>"
               ]
             },
@@ -1205,8 +1233,24 @@
       "title": "Presentations",
       "groups": [
         {
-          "heading": "International Conferences",
+          "heading": "International Conferences &amp; Workshops",
           "entries": [
+            {
+              "date": "2026",
+              "duration": "",
+              "lines": [
+                "<strong>Kruger 2026: Discovery Physics at the LHC, Kruger National Park, South Africa</strong>",
+                "<span class=\"cv-muted\">Invited plenary talk: “The promise and risk of Agentic AI”</span>"
+              ]
+            },
+            {
+              "date": "2026",
+              "duration": "",
+              "lines": [
+                "<strong>Kruger 2026: Discovery Physics at the LHC, Kruger National Park, South Africa</strong>",
+                "<span class=\"cv-muted\">Invited plenary talk: “Education, Outreach &amp; Science Communication initiative”</span>"
+              ]
+            },
             {
               "date": "2026",
               "duration": "",
@@ -1224,19 +1268,19 @@
               ]
             },
             {
+              "date": "2024",
+              "duration": "",
+              "lines": [
+                "<strong>BCVSPIN 2024: Particle Physics and Cosmology in the Himalayas, Kathmandu, Nepal</strong>",
+                "<span class=\"cv-muted\">Invited plenary talk: “What is AI, what is it not, how we use it in physics and how it impacts… you”</span>"
+              ]
+            },
+            {
               "date": "2023",
               "duration": "",
               "lines": [
                 "<strong>11<sup>th</sup> Large Hadron Collider Physics Conference (LHCP), Belgrade, Serbia</strong>",
                 "<span class=\"cv-muted\">Invited talk: “Statistics on participation of emerging countries in LHC and other experiments”</span>"
-              ]
-            },
-            {
-              "date": "2020",
-              "duration": "",
-              "lines": [
-                "<strong>30<sup>th</sup> International Linear Accelerator Conference (LINAC), Liverpool, UK (online)</strong>",
-                "<span class=\"cv-muted\">Invited panelist: “Women in Science and Engineering: Should I stay or should I go now?”</span>"
               ]
             },
             {
@@ -1423,6 +1467,22 @@
               ]
             },
             {
+              "date": "2024",
+              "duration": "",
+              "lines": [
+                "<strong>Bal Prabhat Boarding School, Pokhara, Nepal</strong>",
+                "<span class=\"cv-muted\">Invited speaker: “A journey inside matter: experimental particle physics with ATLAS and DUNE”; adapted for school students</span>"
+              ]
+            },
+            {
+              "date": "2024",
+              "duration": "",
+              "lines": [
+                "<strong>Tribhuvan University, Kathmandu, Nepal</strong>",
+                "<span class=\"cv-muted\">Invited speaker, special talk: “Understanding Machine Learning and AI: a general perspective”; BCVSPIN-2024: Masterclass in Particle Physics &amp; Workshop in Machine Learning</span>"
+              ]
+            },
+            {
               "date": "2023",
               "duration": "",
               "lines": [
@@ -1443,7 +1503,8 @@
               "duration": "",
               "lines": [
                 "<strong>Neutrino Day, Sanford Underground Research Facility, Lead, South Dakota, USA</strong>",
-                "<span class=\"cv-muted\">Keynote speaker at Lead's Opera House; VIP underground visit with YouTuber Physics Girl (Dianna Cowern)</span>",
+                "<span class=\"cv-muted\">Keynote speaker at Lead's Opera House on DUNE</span>",
+                "<span class=\"cv-muted\">VIP underground visit with YouTuber Physics Girl (Dianna Cowern)</span>",
                 "<span class=\"cv-muted\">Live radio broadcast for South Dakota radio about DUNE and Neutrino Day</span>"
               ]
             },
@@ -1452,7 +1513,7 @@
               "duration": "",
               "lines": [
                 "<strong>Royal Astronomical Society of Canada, Toronto, Canada</strong>",
-                "<span class=\"cv-muted\">Invited speaker, Speaker's Night livestream: “What is DUNE? Embark on the underground telescope to pierce the secrets of matter!” [<a href=\"https://www.youtube.com/watch?v=TF9mXxf3c30\" target=\"_blank\" rel=\"noopener\">YouTube</a>]</span>"
+                "<span class=\"cv-muted\">Invited speaker, Speaker's Night livestream: “What is DUNE? Embark on the underground telescope to pierce the secrets of matter!”; online [<a href=\"https://www.youtube.com/watch?v=TF9mXxf3c30\" target=\"_blank\" rel=\"noopener\">YouTube</a>]</span>"
               ]
             },
             {
@@ -1480,8 +1541,16 @@
               "date": "2026",
               "duration": "",
               "lines": [
+                "<strong>Institute of Cybernetics, Mathematics and Physics (ICIMAF), Havana, Cuba</strong>",
+                "<span class=\"cv-muted\">“How to <s>survive</s> thrive in academia”; IV Workshop Mainstreaming Gender Topics in STEM; online</span>"
+              ]
+            },
+            {
+              "date": "2026",
+              "duration": "",
+              "lines": [
                 "<strong>Integrative Think Tank (ITT), AIMS South Africa</strong>",
-                "<span class=\"cv-muted\">Five-day industry-academia workshop; invited talk: “How I became a scientist: the backstory not read on my CV”</span>"
+                "<span class=\"cv-muted\">“How I became a scientist: the backstory not read on my CV”; five-day industry-academia workshop</span>"
               ]
             },
             {
@@ -1498,6 +1567,14 @@
               "lines": [
                 "<strong>AIMS Cameroon, Limbé, Cameroon</strong>",
                 "<span class=\"cv-muted\">“How I became a scientist: the backstory not read on my CV”</span>"
+              ]
+            },
+            {
+              "date": "2024",
+              "duration": "",
+              "lines": [
+                "<strong>Institute of Cybernetics, Mathematics and Physics (ICIMAF), Havana, Cuba</strong>",
+                "<span class=\"cv-muted\">“Navigating academia: dare to be you”; II Workshop Mainstreaming Gender Topics in STEM; online</span>"
               ]
             },
             {
@@ -1529,7 +1606,7 @@
               "duration": "",
               "lines": [
                 "<strong>East African Institute for Fundamental Research (EAIFR), Kigali, Rwanda</strong>",
-                "<span class=\"cv-muted\">Co-talk with Dr. Nour Skaf: “From the smallest to the largest: a journey from particle physics to astrophysics”</span>"
+                "<span class=\"cv-muted\">“From the smallest to the largest: a journey from particle physics to astrophysics”; co-talk with Dr. Nour Skaf</span>"
               ]
             },
             {
@@ -1584,6 +1661,14 @@
               "date": "2020",
               "duration": "",
               "lines": [
+                "<strong>LAAS-CNRS, Toulouse, France</strong>",
+                "<span class=\"cv-muted\">“Particle Physics &amp; Arts &amp; Awareness”; ELIA team, engineering for the life sciences</span>"
+              ]
+            },
+            {
+              "date": "2020",
+              "duration": "",
+              "lines": [
                 "<strong>McGill Physical Society Colloquium, Montréal, Canada (online)</strong>",
                 "<span class=\"cv-muted\">“Data analysis and detector development with ATLAS at the Large Hadron Collider” [<a href=\"https://www.youtube.com/watch?v=cYu4E7PKMRE\" target=\"_blank\" rel=\"noopener\">YouTube</a>]</span>"
               ]
@@ -1612,7 +1697,7 @@
               "duration": "",
               "lines": [
                 "<strong>David C.</strong>, Oepeng T., Prosper H., “PINN-Slicer: Exploiting Rotational Symmetry to Solve the Photon Orbit Equation Around a Black Hole”",
-                "<span class=\"cv-muted\">Submitted to the <a href=\"https://ml4physicalsciences.github.io/2026/\" target=\"_blank\" rel=\"noopener\">ML4PS 2026 workshop</a></span>"
+                "<span class=\"cv-muted\">Accepted to the Machine Learning and the Physical Sciences (ML4PS) 2026 workshop; <a href=\"https://arxiv.org/abs/2611.33953\" target=\"_blank\" rel=\"noopener\">arXiv:2611.33953</a></span>"
               ]
             },
             {
@@ -1897,6 +1982,14 @@
         {
           "heading": "Online &amp; Media",
           "entries": [
+            {
+              "date": "2025",
+              "duration": "",
+              "lines": [
+                "<strong>CERN Courier, March/April 2025, Field Notes</strong>",
+                "<span class=\"cv-muted\">Invited co-author with Joe Haley: “Salam's dream visits the Himalayas” [<a href=\"https://cerncourier.com/wp-content/uploads/2025/03/CERNCourier2025MarApr-digitaledition.pdf\" target=\"_blank\" rel=\"noopener\">CERN Courier</a>], pp. 18–19</span>"
+              ]
+            },
             {
               "date": "2023",
               "duration": "",
